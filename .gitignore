@@ -1,0 +1,13 @@
+# Python
+venv/
+
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.backup
+
+# OS junk
+*Zone.Identifier
+.DS_Store
